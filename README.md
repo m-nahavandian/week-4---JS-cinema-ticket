@@ -13,12 +13,6 @@ A beginner JavaScript exercise that calculates the cost of cinema tickets and ch
 
 ## How to Run
 
-Place `script.js` next to `index.html` and link it from the HTML file:
-
-```html
-<script src="./script.js"></script>
-```
-
 Open `index.html` in a browser, open Developer Tools, and select the Console tab.
 
 ## Example
